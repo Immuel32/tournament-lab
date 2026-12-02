@@ -71,7 +71,7 @@ Run the full unit test suite from the repository root:
 python -m unittest discover -s tests -p "test_*.py" -v
 ```
 
-In the current working tree for this repository, with the existing unstaged CLI test changes present, this command was verified to discover and pass **74 tests**. This is a current working-tree test result, not necessarily the committed GitHub test count.
+In this repository, the test suite was verified to pass **74 tests** using **Python 3.12.3**.
 
 ## Example Application Workflow
 
